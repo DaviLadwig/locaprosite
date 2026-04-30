@@ -209,7 +209,7 @@
 
 .pricing-features {
     margin: 34px 0 0;
-    padding: 0;
+    padding: 10;
     list-style: none;
     display: grid;
     gap: 15px;
@@ -286,6 +286,8 @@
     font-size: 15px;
     line-height: 1.6;
 }
+
+
 
 /* Responsivo */
 @media (max-width: 1180px) {
